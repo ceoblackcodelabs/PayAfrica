@@ -1,0 +1,78 @@
+{% extends 'test_mpesa/base.html' %}
+
+{% block title %}Check Status - PayAfrica M-Pesa Test{% endblock %}
+
+{% block page_title %}Check Transaction Status{% endblock %}
+
+{% block content %}
+<div class="row">
+    <div class="col-md-6">
+        <div class="card">
+            <div class="card-header">
+                <h5 class="mb-0">Status Query</h5>
+            </div>
+            <div class="card-body">
+                <form method="POST">
+                    {% csrf_token %}
+                    <div class="mb-3">
+                        <label class="form-label">Checkout Request ID</label>
+                        <input type="text" class="form-control" name="checkout_request_id"
+                               placeholder="ws_CO_123456789" value="{{ checkout_id }}" required>
+                        <small class="text-muted">From the STK Push response</small>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary w-100">
+                        <i class="bi bi-search"></i> Check Status
+                    </button>
+                </form>
+                <hr>
+                <div class="text-center">
+                    <small>Last checkout ID: <code>{{ request.session.last_checkout_id|default:"None" }}</code></small>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-6">
+        <div class="card">
+            <div class="card-header">
+                <h5 class="mb-0">Status Result</h5>
+            </div>
+            <div class="card-body">
+                {% if response %}
+                    <div class="json-viewer">
+                        <pre>{{ response|json_script:"response-data" }}</pre>
+                    </div>
+                    <div class="mt-3">
+                        <p><strong>Status:</strong>
+                            {% if response.success %}
+                                <span class="badge bg-success">Success</span>
+                            {% else %}
+                                <span class="badge bg-danger">Failed</span>
+                            {% endif %}
+                        </p>
+                        {% if response.data %}
+                            <p><strong>Status:</strong>
+                                <span class="status-badge status-{{ response.data.status }}">
+                                    {{ response.data.status|upper }}
+                                </span>
+                            </p>
+                            {% if response.data.transaction_id %}
+                                <p><strong>Receipt:</strong> <code>{{ response.data.transaction_id }}</code></p>
+                            {% endif %}
+                            <p><strong>Amount:</strong> KES {{ response.data.amount }}</p>
+                            <p><strong>Phone:</strong> {{ response.data.phone_number }}</p>
+                            <p><strong>Created:</strong> {{ response.data.created_at }}</p>
+                        {% endif %}
+                    </div>
+                {% else %}
+                    <div class="text-center text-muted py-5">
+                        <i class="bi bi-clock" style="font-size: 3rem;"></i>
+                        <p class="mt-2">Waiting for status check...</p>
+                    </div>
+                {% endif %}
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

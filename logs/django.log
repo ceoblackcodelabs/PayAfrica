@@ -1,0 +1,159 @@
+INFO 2026-07-16 17:14:17,640 autoreload 16328 124168188117120 Watching for file changes with StatReloader
+INFO 2026-07-16 17:14:43,285 autoreload 16565 126858508861568 Watching for file changes with StatReloader
+WARNING 2026-07-16 17:14:53,745 log 16565 126858343478976 Not Found: /
+WARNING 2026-07-16 17:14:53,746 basehttp 16565 126858343478976 "GET / HTTP/1.1" 404 2987
+WARNING 2026-07-16 17:16:04,483 log 16565 126858335086272 Bad Request: /api/stk-push/
+WARNING 2026-07-16 17:16:04,484 basehttp 16565 126858335086272 "POST /api/stk-push/ HTTP/1.1" 400 73
+WARNING 2026-07-16 17:16:21,287 log 16565 126858335086272 Bad Request: /api/stk-push/
+WARNING 2026-07-16 17:16:21,287 basehttp 16565 126858335086272 "POST /api/stk-push/ HTTP/1.1" 400 73
+INFO 2026-07-16 17:16:34,106 basehttp 16565 126858335086272 "POST /api/stk-push/ HTTP/1.1" 200 252
+WARNING 2026-07-16 17:16:54,442 log 16565 126858335086272 Not Found: /api/check-status/
+WARNING 2026-07-16 17:16:54,443 basehttp 16565 126858335086272 "POST /api/check-status/ HTTP/1.1" 404 49
+INFO 2026-07-16 17:21:46,004 autoreload 16565 126858508861568 /home/blacksheep/CODES/venv/PayAfrica/PayAfrica/urls.py changed, reloading.
+INFO 2026-07-16 17:21:46,433 autoreload 18059 139302428160128 Watching for file changes with StatReloader
+INFO 2026-07-16 17:22:00,146 autoreload 18059 139302428160128 /home/blacksheep/CODES/venv/PayAfrica/PayAfrica/settings.py changed, reloading.
+INFO 2026-07-16 17:22:00,631 autoreload 18115 133683230527616 Watching for file changes with StatReloader
+INFO 2026-07-16 17:22:09,306 autoreload 18169 125947542102144 Watching for file changes with StatReloader
+INFO 2026-07-16 17:22:29,757 basehttp 18115 133683067483840 "GET /test/ HTTP/1.1" 200 8025
+WARNING 2026-07-16 17:22:30,135 log 18115 133683067483840 Not Found: /favicon.ico
+WARNING 2026-07-16 17:22:30,135 basehttp 18115 133683067483840 "GET /favicon.ico HTTP/1.1" 404 3143
+WARNING 2026-07-16 17:22:34,743 log 18115 133683059091136 Not Found: /api/transactions/
+WARNING 2026-07-16 17:22:34,745 basehttp 18115 133683059091136 "GET /api/transactions/ HTTP/1.1" 404 3161
+INFO 2026-07-16 17:22:34,751 basehttp 18115 133683067483840 "GET /test/test/transactions/ HTTP/1.1" 200 6724
+INFO 2026-07-16 17:22:37,129 basehttp 18115 133683067483840 "GET /test/test/stk-push/ HTTP/1.1" 200 8423
+INFO 2026-07-16 17:23:07,985 basehttp 18115 133683059091136 "POST /api/stk-push/ HTTP/1.1" 200 252
+INFO 2026-07-16 17:23:08,005 basehttp 18115 133683067483840 "POST /test/test/stk-push/ HTTP/1.1" 200 9771
+INFO 2026-07-16 17:23:15,854 basehttp 18115 133683067483840 "GET /test/test/check-status/ HTTP/1.1" 200 7125
+INFO 2026-07-16 17:23:20,284 basehttp 18115 133683059091136 "POST /api/check-status/ HTTP/1.1" 200 552
+INFO 2026-07-16 17:23:20,291 basehttp 18115 133683067483840 "POST /test/test/check-status/ HTTP/1.1" 200 8862
+INFO 2026-07-16 17:23:28,863 basehttp 18115 133683059091136 "POST /api/check-status/ HTTP/1.1" 200 552
+INFO 2026-07-16 17:23:28,871 basehttp 18115 133683067483840 "POST /test/test/check-status/ HTTP/1.1" 200 8862
+INFO 2026-07-16 17:23:31,679 basehttp 18115 133683059091136 "POST /api/check-status/ HTTP/1.1" 200 552
+INFO 2026-07-16 17:23:31,684 basehttp 18115 133683067483840 "POST /test/test/check-status/ HTTP/1.1" 200 8862
+INFO 2026-07-16 17:23:33,718 basehttp 18115 133683067483840 "GET /test/test/search/ HTTP/1.1" 200 6889
+WARNING 2026-07-16 17:23:37,108 log 18115 133683059091136 Not Found: /api/transactions/
+WARNING 2026-07-16 17:23:37,109 basehttp 18115 133683059091136 "GET /api/transactions/ HTTP/1.1" 404 3161
+INFO 2026-07-16 17:23:37,112 basehttp 18115 133683067483840 "GET /test/test/transactions/ HTTP/1.1" 200 6724
+INFO 2026-07-16 17:24:38,923 autoreload 18115 133683230527616 /home/blacksheep/CODES/venv/PayAfrica/mpesa/views.py changed, reloading.
+INFO 2026-07-16 17:24:39,331 autoreload 18632 125647783407744 Watching for file changes with StatReloader
+INFO 2026-07-16 17:24:51,080 autoreload 18632 125647783407744 /home/blacksheep/CODES/venv/PayAfrica/mpesa/urls.py changed, reloading.
+INFO 2026-07-16 17:24:51,502 autoreload 18686 138170892034176 Watching for file changes with StatReloader
+INFO 2026-07-16 17:24:55,743 basehttp 18686 138170721101504 "GET /api/transactions/ HTTP/1.1" 200 1088
+INFO 2026-07-16 17:24:55,763 basehttp 18686 138170729494208 "GET /test/test/transactions/ HTTP/1.1" 200 7229
+INFO 2026-07-16 17:25:27,867 autoreload 18686 138170892034176 /home/blacksheep/CODES/venv/PayAfrica/test_mpesa/views.py changed, reloading.
+INFO 2026-07-16 17:25:28,340 autoreload 18804 133543235838080 Watching for file changes with StatReloader
+INFO 2026-07-16 17:25:57,081 basehttp 18804 133543061612224 "GET /api/transactions/ HTTP/1.1" 200 1088
+INFO 2026-07-16 17:25:57,094 basehttp 18804 133543053219520 "GET /api/transactions/?status=pending HTTP/1.1" 200 559
+INFO 2026-07-16 17:25:57,104 basehttp 18804 133543044826816 "GET /api/transactions/?status=success HTTP/1.1" 200 53
+INFO 2026-07-16 17:25:57,117 basehttp 18804 133543053219520 "GET /api/transactions/?status=failed HTTP/1.1" 200 581
+INFO 2026-07-16 17:25:57,127 basehttp 18804 133543044826816 "GET /api/transactions/?status=cancelled HTTP/1.1" 200 53
+INFO 2026-07-16 17:25:57,138 basehttp 18804 133543053219520 "GET /api/transactions/?status=timeout HTTP/1.1" 200 53
+INFO 2026-07-16 17:25:57,158 basehttp 18804 133543070004928 "GET /test/test/transactions/ HTTP/1.1" 200 8536
+INFO 2026-07-16 17:25:59,739 basehttp 18804 133543061612224 "GET /api/transactions/?status=pending HTTP/1.1" 200 559
+INFO 2026-07-16 17:25:59,753 basehttp 18804 133543053219520 "GET /api/transactions/?status=pending HTTP/1.1" 200 559
+INFO 2026-07-16 17:25:59,763 basehttp 18804 133543044826816 "GET /api/transactions/?status=success HTTP/1.1" 200 53
+INFO 2026-07-16 17:25:59,774 basehttp 18804 133543053219520 "GET /api/transactions/?status=failed HTTP/1.1" 200 581
+INFO 2026-07-16 17:25:59,786 basehttp 18804 133543044826816 "GET /api/transactions/?status=cancelled HTTP/1.1" 200 53
+INFO 2026-07-16 17:25:59,794 basehttp 18804 133543053219520 "GET /api/transactions/?status=timeout HTTP/1.1" 200 53
+INFO 2026-07-16 17:25:59,797 basehttp 18804 133543070004928 "GET /test/test/transactions/?status=pending HTTP/1.1" 200 7813
+INFO 2026-07-16 17:26:00,593 basehttp 18804 133543053219520 "GET /api/transactions/?status=success HTTP/1.1" 200 53
+INFO 2026-07-16 17:26:00,604 basehttp 18804 133543061612224 "GET /api/transactions/?status=pending HTTP/1.1" 200 559
+INFO 2026-07-16 17:26:00,616 basehttp 18804 133543044826816 "GET /api/transactions/?status=success HTTP/1.1" 200 53
+INFO 2026-07-16 17:26:00,629 basehttp 18804 133543061612224 "GET /api/transactions/?status=failed HTTP/1.1" 200 581
+INFO 2026-07-16 17:26:00,641 basehttp 18804 133543044826816 "GET /api/transactions/?status=cancelled HTTP/1.1" 200 53
+INFO 2026-07-16 17:26:00,656 basehttp 18804 133543061612224 "GET /api/transactions/?status=timeout HTTP/1.1" 200 53
+INFO 2026-07-16 17:26:00,661 basehttp 18804 133543070004928 "GET /test/test/transactions/?status=success HTTP/1.1" 200 7597
+INFO 2026-07-16 17:26:01,490 basehttp 18804 133543061612224 "GET /api/transactions/?status=failed HTTP/1.1" 200 581
+INFO 2026-07-16 17:26:01,503 basehttp 18804 133543053219520 "GET /api/transactions/?status=pending HTTP/1.1" 200 559
+INFO 2026-07-16 17:26:01,512 basehttp 18804 133543044826816 "GET /api/transactions/?status=success HTTP/1.1" 200 53
+INFO 2026-07-16 17:26:01,523 basehttp 18804 133543053219520 "GET /api/transactions/?status=failed HTTP/1.1" 200 581
+INFO 2026-07-16 17:26:01,536 basehttp 18804 133543044826816 "GET /api/transactions/?status=cancelled HTTP/1.1" 200 53
+INFO 2026-07-16 17:26:01,544 basehttp 18804 133543053219520 "GET /api/transactions/?status=timeout HTTP/1.1" 200 53
+INFO 2026-07-16 17:26:01,547 basehttp 18804 133543070004928 "GET /test/test/transactions/?status=failed HTTP/1.1" 200 7794
+INFO 2026-07-16 17:26:02,147 basehttp 18804 133543053219520 "GET /api/transactions/?status=cancelled HTTP/1.1" 200 53
+INFO 2026-07-16 17:26:02,157 basehttp 18804 133543061612224 "GET /api/transactions/?status=pending HTTP/1.1" 200 559
+INFO 2026-07-16 17:26:02,170 basehttp 18804 133543044826816 "GET /api/transactions/?status=success HTTP/1.1" 200 53
+INFO 2026-07-16 17:26:02,180 basehttp 18804 133543061612224 "GET /api/transactions/?status=failed HTTP/1.1" 200 581
+INFO 2026-07-16 17:26:02,189 basehttp 18804 133543044826816 "GET /api/transactions/?status=cancelled HTTP/1.1" 200 53
+INFO 2026-07-16 17:26:02,203 basehttp 18804 133543061612224 "GET /api/transactions/?status=timeout HTTP/1.1" 200 53
+INFO 2026-07-16 17:26:02,207 basehttp 18804 133543070004928 "GET /test/test/transactions/?status=cancelled HTTP/1.1" 200 7599
+INFO 2026-07-16 17:26:02,938 basehttp 18804 133543053219520 "GET /api/transactions/?status=timeout HTTP/1.1" 200 53
+INFO 2026-07-16 17:26:02,952 basehttp 18804 133543044826816 "GET /api/transactions/?status=pending HTTP/1.1" 200 559
+INFO 2026-07-16 17:26:02,962 basehttp 18804 133543061612224 "GET /api/transactions/?status=success HTTP/1.1" 200 53
+INFO 2026-07-16 17:26:02,973 basehttp 18804 133543044826816 "GET /api/transactions/?status=failed HTTP/1.1" 200 581
+INFO 2026-07-16 17:26:02,984 basehttp 18804 133543036434112 "GET /api/transactions/?status=cancelled HTTP/1.1" 200 53
+INFO 2026-07-16 17:26:02,997 basehttp 18804 133543044826816 "GET /api/transactions/?status=timeout HTTP/1.1" 200 53
+INFO 2026-07-16 17:26:03,000 basehttp 18804 133543070004928 "GET /test/test/transactions/?status=timeout HTTP/1.1" 200 7597
+INFO 2026-07-16 17:26:04,104 basehttp 18804 133543044826816 "GET /api/transactions/?status=pending HTTP/1.1" 200 559
+INFO 2026-07-16 17:26:04,113 basehttp 18804 133543036434112 "GET /api/transactions/?status=pending HTTP/1.1" 200 559
+INFO 2026-07-16 17:26:04,122 basehttp 18804 133543053219520 "GET /api/transactions/?status=success HTTP/1.1" 200 53
+INFO 2026-07-16 17:26:04,134 basehttp 18804 133543036434112 "GET /api/transactions/?status=failed HTTP/1.1" 200 581
+INFO 2026-07-16 17:26:04,145 basehttp 18804 133543053219520 "GET /api/transactions/?status=cancelled HTTP/1.1" 200 53
+INFO 2026-07-16 17:26:04,155 basehttp 18804 133543061612224 "GET /api/transactions/?status=timeout HTTP/1.1" 200 53
+INFO 2026-07-16 17:26:04,160 basehttp 18804 133543070004928 "GET /test/test/transactions/?status=pending HTTP/1.1" 200 7813
+INFO 2026-07-16 17:26:05,214 basehttp 18804 133543061612224 "GET /api/transactions/?status=all HTTP/1.1" 200 53
+INFO 2026-07-16 17:26:05,226 basehttp 18804 133543053219520 "GET /api/transactions/?status=pending HTTP/1.1" 200 559
+INFO 2026-07-16 17:26:05,236 basehttp 18804 133543044826816 "GET /api/transactions/?status=success HTTP/1.1" 200 53
+INFO 2026-07-16 17:26:05,248 basehttp 18804 133543053219520 "GET /api/transactions/?status=failed HTTP/1.1" 200 581
+INFO 2026-07-16 17:26:05,257 basehttp 18804 133543044826816 "GET /api/transactions/?status=cancelled HTTP/1.1" 200 53
+INFO 2026-07-16 17:26:05,268 basehttp 18804 133543053219520 "GET /api/transactions/?status=timeout HTTP/1.1" 200 53
+INFO 2026-07-16 17:26:05,272 basehttp 18804 133543070004928 "GET /test/test/transactions/?status=all HTTP/1.1" 200 7593
+INFO 2026-07-16 17:26:06,802 basehttp 18804 133543053219520 "GET /api/transactions/?status=all HTTP/1.1" 200 53
+INFO 2026-07-16 17:26:06,815 basehttp 18804 133543044826816 "GET /api/transactions/?status=pending HTTP/1.1" 200 559
+INFO 2026-07-16 17:26:06,827 basehttp 18804 133543061612224 "GET /api/transactions/?status=success HTTP/1.1" 200 53
+INFO 2026-07-16 17:26:06,839 basehttp 18804 133543044826816 "GET /api/transactions/?status=failed HTTP/1.1" 200 581
+INFO 2026-07-16 17:26:06,852 basehttp 18804 133543061612224 "GET /api/transactions/?status=cancelled HTTP/1.1" 200 53
+INFO 2026-07-16 17:26:06,866 basehttp 18804 133543044826816 "GET /api/transactions/?status=timeout HTTP/1.1" 200 53
+INFO 2026-07-16 17:26:06,869 basehttp 18804 133543070004928 "GET /test/test/transactions/?status=all HTTP/1.1" 200 7593
+INFO 2026-07-16 17:26:09,113 basehttp 18804 133543044826816 "GET /api/transactions/?status=success HTTP/1.1" 200 53
+INFO 2026-07-16 17:26:09,122 basehttp 18804 133543053219520 "GET /api/transactions/?status=pending HTTP/1.1" 200 559
+INFO 2026-07-16 17:26:09,136 basehttp 18804 133543061612224 "GET /api/transactions/?status=success HTTP/1.1" 200 53
+INFO 2026-07-16 17:26:09,148 basehttp 18804 133543053219520 "GET /api/transactions/?status=failed HTTP/1.1" 200 581
+INFO 2026-07-16 17:26:09,159 basehttp 18804 133543061612224 "GET /api/transactions/?status=cancelled HTTP/1.1" 200 53
+INFO 2026-07-16 17:26:09,172 basehttp 18804 133543053219520 "GET /api/transactions/?status=timeout HTTP/1.1" 200 53
+INFO 2026-07-16 17:26:09,176 basehttp 18804 133543070004928 "GET /test/test/transactions/?status=success HTTP/1.1" 200 7597
+INFO 2026-07-16 17:26:09,811 basehttp 18804 133543053219520 "GET /api/transactions/?status=failed HTTP/1.1" 200 581
+INFO 2026-07-16 17:26:09,822 basehttp 18804 133543044826816 "GET /api/transactions/?status=pending HTTP/1.1" 200 559
+INFO 2026-07-16 17:26:09,834 basehttp 18804 133543061612224 "GET /api/transactions/?status=success HTTP/1.1" 200 53
+INFO 2026-07-16 17:26:09,846 basehttp 18804 133543044826816 "GET /api/transactions/?status=failed HTTP/1.1" 200 581
+INFO 2026-07-16 17:26:09,857 basehttp 18804 133543061612224 "GET /api/transactions/?status=cancelled HTTP/1.1" 200 53
+INFO 2026-07-16 17:26:09,866 basehttp 18804 133543044826816 "GET /api/transactions/?status=timeout HTTP/1.1" 200 53
+INFO 2026-07-16 17:26:09,868 basehttp 18804 133543070004928 "GET /test/test/transactions/?status=failed HTTP/1.1" 200 7794
+INFO 2026-07-16 17:26:11,839 basehttp 18804 133543044826816 "GET /api/transactions/?status=cancelled HTTP/1.1" 200 53
+INFO 2026-07-16 17:26:11,851 basehttp 18804 133543053219520 "GET /api/transactions/?status=pending HTTP/1.1" 200 559
+INFO 2026-07-16 17:26:11,861 basehttp 18804 133543061612224 "GET /api/transactions/?status=success HTTP/1.1" 200 53
+INFO 2026-07-16 17:26:11,875 basehttp 18804 133543053219520 "GET /api/transactions/?status=failed HTTP/1.1" 200 581
+INFO 2026-07-16 17:26:11,886 basehttp 18804 133543061612224 "GET /api/transactions/?status=cancelled HTTP/1.1" 200 53
+INFO 2026-07-16 17:26:11,898 basehttp 18804 133543053219520 "GET /api/transactions/?status=timeout HTTP/1.1" 200 53
+INFO 2026-07-16 17:26:11,902 basehttp 18804 133543070004928 "GET /test/test/transactions/?status=cancelled HTTP/1.1" 200 7599
+INFO 2026-07-16 17:26:12,956 basehttp 18804 133543053219520 "GET /api/transactions/?status=all HTTP/1.1" 200 53
+INFO 2026-07-16 17:26:12,968 basehttp 18804 133543044826816 "GET /api/transactions/?status=pending HTTP/1.1" 200 559
+INFO 2026-07-16 17:26:12,979 basehttp 18804 133543061612224 "GET /api/transactions/?status=success HTTP/1.1" 200 53
+INFO 2026-07-16 17:26:12,991 basehttp 18804 133543044826816 "GET /api/transactions/?status=failed HTTP/1.1" 200 581
+INFO 2026-07-16 17:26:13,001 basehttp 18804 133543061612224 "GET /api/transactions/?status=cancelled HTTP/1.1" 200 53
+INFO 2026-07-16 17:26:13,013 basehttp 18804 133543044826816 "GET /api/transactions/?status=timeout HTTP/1.1" 200 53
+INFO 2026-07-16 17:26:13,018 basehttp 18804 133543070004928 "GET /test/test/transactions/?status=all HTTP/1.1" 200 7593
+INFO 2026-07-16 17:26:16,302 basehttp 18804 133543044826816 "GET /api/transactions/?status=all HTTP/1.1" 200 53
+INFO 2026-07-16 17:26:16,314 basehttp 18804 133543061612224 "GET /api/transactions/?status=pending HTTP/1.1" 200 559
+INFO 2026-07-16 17:26:16,324 basehttp 18804 133543053219520 "GET /api/transactions/?status=success HTTP/1.1" 200 53
+INFO 2026-07-16 17:26:16,335 basehttp 18804 133543061612224 "GET /api/transactions/?status=failed HTTP/1.1" 200 581
+INFO 2026-07-16 17:26:16,346 basehttp 18804 133543053219520 "GET /api/transactions/?status=cancelled HTTP/1.1" 200 53
+INFO 2026-07-16 17:26:16,354 basehttp 18804 133543061612224 "GET /api/transactions/?status=timeout HTTP/1.1" 200 53
+INFO 2026-07-16 17:26:16,358 basehttp 18804 133543070004928 "GET /test/test/transactions/?status=all HTTP/1.1" 200 7593
+WARNING 2026-07-16 17:26:16,551 log 18804 133543070004928 Not Found: /favicon.ico
+WARNING 2026-07-16 17:26:16,551 basehttp 18804 133543070004928 "GET /favicon.ico HTTP/1.1" 404 3336
+INFO 2026-07-16 17:26:18,188 basehttp 18804 133543070004928 "GET /test/docs/ HTTP/1.1" 200 10436
+INFO 2026-07-16 17:26:32,962 basehttp 18804 133543061612224 "GET /api/transactions/ HTTP/1.1" 200 1088
+INFO 2026-07-16 17:26:32,975 basehttp 18804 133543044826816 "GET /api/transactions/?status=pending HTTP/1.1" 200 559
+INFO 2026-07-16 17:26:32,984 basehttp 18804 133543053219520 "GET /api/transactions/?status=success HTTP/1.1" 200 53
+INFO 2026-07-16 17:26:32,995 basehttp 18804 133543044826816 "GET /api/transactions/?status=failed HTTP/1.1" 200 581
+INFO 2026-07-16 17:26:33,006 basehttp 18804 133543053219520 "GET /api/transactions/?status=cancelled HTTP/1.1" 200 53
+INFO 2026-07-16 17:26:33,016 basehttp 18804 133543044826816 "GET /api/transactions/?status=timeout HTTP/1.1" 200 53
+INFO 2026-07-16 17:26:33,022 basehttp 18804 133543070004928 "GET /test/test/transactions/ HTTP/1.1" 200 8536
+INFO 2026-07-16 17:26:33,749 basehttp 18804 133543070004928 "GET /test/test/search/ HTTP/1.1" 200 6889
+INFO 2026-07-16 17:26:34,644 basehttp 18804 133543070004928 "GET /test/test/search/ HTTP/1.1" 200 6889
+INFO 2026-07-16 17:26:35,113 basehttp 18804 133543070004928 "GET /test/test/check-status/ HTTP/1.1" 200 7125
+INFO 2026-07-16 17:26:36,101 basehttp 18804 133543070004928 "GET /test/test/stk-push/ HTTP/1.1" 200 8423
+INFO 2026-07-16 17:26:36,898 basehttp 18804 133543070004928 "GET /test/ HTTP/1.1" 200 9227
+INFO 2026-07-16 17:47:36,123 autoreload 21391 126783473160320 Watching for file changes with StatReloader
+INFO 2026-07-16 17:47:46,686 autoreload 21427 136493145837696 Watching for file changes with StatReloader

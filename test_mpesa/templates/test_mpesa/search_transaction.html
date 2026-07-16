@@ -1,0 +1,73 @@
+{% extends 'test_mpesa/base.html' %}
+
+{% block title %}Search Transaction - PayAfrica M-Pesa Test{% endblock %}
+
+{% block page_title %}Search by Account Reference{% endblock %}
+
+{% block content %}
+<div class="row">
+    <div class="col-md-6">
+        <div class="card">
+            <div class="card-header">
+                <h5 class="mb-0">Search</h5>
+            </div>
+            <div class="card-body">
+                <form method="POST">
+                    {% csrf_token %}
+                    <div class="mb-3">
+                        <label class="form-label">Account Reference</label>
+                        <input type="text" class="form-control" name="account_reference"
+                               placeholder="INV-12345" value="{{ account_reference }}" required>
+                        <small class="text-muted">From the STK Push request</small>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary w-100">
+                        <i class="bi bi-search-heart"></i> Search
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-6">
+        <div class="card">
+            <div class="card-header">
+                <h5 class="mb-0">Results</h5>
+            </div>
+            <div class="card-body">
+                {% if transactions %}
+                    <div class="list-group">
+                        {% for transaction in transactions %}
+                        <div class="list-group-item">
+                            <div class="d-flex justify-content-between align-items-center">
+                                <div>
+                                    <strong>KES {{ transaction.amount }}</strong>
+                                    <span class="badge status-{{ transaction.status }} ms-2">
+                                        {{ transaction.status|upper }}
+                                    </span>
+                                </div>
+                                <small>{{ transaction.phone_number }}</small>
+                            </div>
+                            <div class="small text-muted mt-1">
+                                Checkout: {{ transaction.checkout_request_id|default:"-" }}
+                                {% if transaction.transaction_id %}
+                                    | Receipt: {{ transaction.transaction_id }}
+                                {% endif %}
+                            </div>
+                            <div class="small text-muted">
+                                {{ transaction.created_at }}
+                            </div>
+                        </div>
+                        {% endfor %}
+                    </div>
+                {% else %}
+                    <div class="text-center text-muted py-5">
+                        <i class="bi bi-search" style="font-size: 3rem;"></i>
+                        <p class="mt-2">Enter a reference to search</p>
+                    </div>
+                {% endif %}
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

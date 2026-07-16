@@ -1,0 +1,9 @@
+curl -X POST http://localhost:8000/api/stk-push/ \
+  -H "Content-Type: application/json" \
+  -d '{
+    "phone_number": "254768075539",
+    "amount": 100,
+    "account_reference": "INV-12345",
+    "transaction_desc": "Payment for invoice",
+    "metadata": {"customer_id": 123}
+  }'

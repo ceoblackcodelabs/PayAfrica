@@ -1,0 +1,82 @@
+DEBUG 2026-07-16 17:16:31,018 utils 16565 126858335086272 Environment: production
+DEBUG 2026-07-16 17:16:31,018 utils 16565 126858335086272 Business Short Code: 4673819
+DEBUG 2026-07-16 17:16:31,018 utils 16565 126858335086272 Till Number: 3455421
+DEBUG 2026-07-16 17:16:31,019 utils 16565 126858335086272 Callback URL: https://your-ngrok-url.ngrok.io/mpesa/callback/
+DEBUG 2026-07-16 17:16:31,019 utils 16565 126858335086272 Transaction Type: CustomerBuyGoodsOnline
+DEBUG 2026-07-16 17:16:31,019 utils 16565 126858335086272 Getting access token from: https://api.safaricom.co.ke/oauth/v1/generate?grant_type=client_credentials
+DEBUG 2026-07-16 17:16:33,536 utils 16565 126858335086272 Token response status: 200
+INFO 2026-07-16 17:16:33,537 utils 16565 126858335086272 Access token obtained successfully
+DEBUG 2026-07-16 17:16:33,539 utils 16565 126858335086272 STK Push Payload: {
+  "BusinessShortCode": "4673819",
+  "Password": "NDY3MzgxOTU1Yzc5YmFlODhmNWNiMjZhMDMxZTJiODc1YTgyMDQ5YTQzYzhjOWExMWFmYjAyZjY4ZThlOTIxOWJjZGI5YzYyMDI2MDcxNjE3MTYzMw==",
+  "Timestamp": "20260716171633",
+  "TransactionType": "CustomerBuyGoodsOnline",
+  "Amount": "100",
+  "PartyA": "254768075539",
+  "PartyB": "3455421",
+  "PhoneNumber": "254768075539",
+  "CallBackURL": "https://your-ngrok-url.ngrok.io/mpesa/callback/",
+  "AccountReference": "INV-12345",
+  "TransactionDesc": "Payment for i"
+}
+DEBUG 2026-07-16 17:16:34,084 utils 16565 126858335086272 STK Push Response Status: 200
+DEBUG 2026-07-16 17:16:34,084 utils 16565 126858335086272 STK Push Response: {
+            "MerchantRequestID":"99f2-4da4-a0db-a9e31a407b2f2723224",
+            "CheckoutRequestID":"ws_CO_16072026171634940768075539",
+            "ResponseCode": "0",
+            "ResponseDescription":"Success. Request accepted for processing",
+            "CustomerMessage":"Success. Request accepted for processing"
+        }
+        
+INFO 2026-07-16 17:16:34,084 utils 16565 126858335086272 STK Push successful: ws_CO_16072026171634940768075539
+DEBUG 2026-07-16 17:23:03,895 utils 18115 133683059091136 Environment: production
+DEBUG 2026-07-16 17:23:03,895 utils 18115 133683059091136 Business Short Code: 4673819
+DEBUG 2026-07-16 17:23:03,895 utils 18115 133683059091136 Till Number: 3455421
+DEBUG 2026-07-16 17:23:03,895 utils 18115 133683059091136 Callback URL: https://your-ngrok-url.ngrok.io/mpesa/callback/
+DEBUG 2026-07-16 17:23:03,895 utils 18115 133683059091136 Transaction Type: CustomerBuyGoodsOnline
+DEBUG 2026-07-16 17:23:03,895 utils 18115 133683059091136 Getting access token from: https://api.safaricom.co.ke/oauth/v1/generate?grant_type=client_credentials
+DEBUG 2026-07-16 17:23:06,468 utils 18115 133683059091136 Token response status: 200
+INFO 2026-07-16 17:23:06,468 utils 18115 133683059091136 Access token obtained successfully
+DEBUG 2026-07-16 17:23:06,470 utils 18115 133683059091136 STK Push Payload: {
+  "BusinessShortCode": "4673819",
+  "Password": "NDY3MzgxOTU1Yzc5YmFlODhmNWNiMjZhMDMxZTJiODc1YTgyMDQ5YTQzYzhjOWExMWFmYjAyZjY4ZThlOTIxOWJjZGI5YzYyMDI2MDcxNjE3MjMwNg==",
+  "Timestamp": "20260716172306",
+  "TransactionType": "CustomerBuyGoodsOnline",
+  "Amount": "1",
+  "PartyA": "254768075539",
+  "PartyB": "3455421",
+  "PhoneNumber": "254768075539",
+  "CallBackURL": "https://your-ngrok-url.ngrok.io/mpesa/callback/",
+  "AccountReference": "testing",
+  "TransactionDesc": "testing"
+}
+DEBUG 2026-07-16 17:23:07,955 utils 18115 133683059091136 STK Push Response Status: 200
+DEBUG 2026-07-16 17:23:07,955 utils 18115 133683059091136 STK Push Response: {
+            "MerchantRequestID":"aa3a-4727-8e7c-2241c36ed89d2217009",
+            "CheckoutRequestID":"ws_CO_16072026172308158768075539",
+            "ResponseCode": "0",
+            "ResponseDescription":"Success. Request accepted for processing",
+            "CustomerMessage":"Success. Request accepted for processing"
+        }
+        
+INFO 2026-07-16 17:23:07,955 utils 18115 133683059091136 STK Push successful: ws_CO_16072026172308158768075539
+DEBUG 2026-07-16 17:23:18,579 utils 18115 133683059091136 Getting access token from: https://api.safaricom.co.ke/oauth/v1/generate?grant_type=client_credentials
+DEBUG 2026-07-16 17:23:19,732 utils 18115 133683059091136 Token response status: 200
+INFO 2026-07-16 17:23:19,732 utils 18115 133683059091136 Access token obtained successfully
+DEBUG 2026-07-16 17:23:19,734 utils 18115 133683059091136 Status Query Payload: {
+  "BusinessShortCode": "4673819",
+  "Password": "NDY3MzgxOTU1Yzc5YmFlODhmNWNiMjZhMDMxZTJiODc1YTgyMDQ5YTQzYzhjOWExMWFmYjAyZjY4ZThlOTIxOWJjZGI5YzYyMDI2MDcxNjE3MjMxOQ==",
+  "Timestamp": "20260716172319",
+  "CheckoutRequestID": "ws_CO_16072026172308158768075539"
+}
+DEBUG 2026-07-16 17:23:20,260 utils 18115 133683059091136 Status Query Response Status: 200
+DEBUG 2026-07-16 17:23:20,260 utils 18115 133683059091136 Status Query Response: {
+            "ResponseCode": "0",
+            "ResponseDescription":"The service request has been accepted successfully",
+            "MerchantRequestID":"aa3a-4727-8e7c-2241c36ed89d2217009",
+            "CheckoutRequestID":"ws_CO_16072026172308158768075539",
+            "ResultCode": "4999",
+            "ResultDesc":"The transaction is still under processing"
+        }
+        
+ERROR 2026-07-16 17:23:20,261 utils 18115 133683059091136 Transaction failed: 4999 - The transaction is still under processing

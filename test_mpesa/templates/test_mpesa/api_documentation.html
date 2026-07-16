@@ -1,0 +1,58 @@
+{% extends 'test_mpesa/base.html' %}
+
+{% block title %}API Documentation - PayAfrica M-Pesa Test{% endblock %}
+
+{% block page_title %}API Documentation{% endblock %}
+
+{% block content %}
+<div class="row">
+    <div class="col-12">
+        <div class="card">
+            <div class="card-header">
+                <h5 class="mb-0">Base URL</h5>
+            </div>
+            <div class="card-body">
+                <code>{{ base_url }}</code>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row mt-4">
+    {% for endpoint in endpoints %}
+    <div class="col-12 mb-4">
+        <div class="card">
+            <div class="card-header">
+                <h5 class="mb-0">
+                    <span class="badge bg-{% if endpoint.method == 'POST' %}success{% elif endpoint.method == 'GET' %}info{% else %}warning{% endif %} me-2">
+                        {{ endpoint.method }}
+                    </span>
+                    {{ endpoint.path }}
+                </h5>
+            </div>
+            <div class="card-body">
+                <p><strong>Description:</strong> {{ endpoint.description }}</p>
+
+                {% if endpoint.request_body %}
+                <p><strong>Request Body:</strong></p>
+                <div class="json-viewer">
+                    <pre>{{ endpoint.request_body|json_script:"request-body" }}</pre>
+                </div>
+                {% endif %}
+
+                <div class="mt-3">
+                    <h6>Example cURL:</h6>
+                    <div class="bg-dark text-light p-3 rounded">
+                        <code>curl -X {{ endpoint.method }} {{ base_url }}{{ endpoint.path }} \</code><br>
+                        <code>  -H "Content-Type: application/json" \</code><br>
+                        {% if endpoint.request_body %}
+                        <code>  -d '{{ endpoint.request_body|json_script:"curl-body" }}'</code>
+                        {% endif %}
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    {% endfor %}
+</div>
+{% endblock %}

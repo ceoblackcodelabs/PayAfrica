@@ -1,0 +1,100 @@
+{% extends 'test_mpesa/base.html' %}
+
+{% block title %}Dashboard - PayAfrica M-Pesa Test{% endblock %}
+
+{% block page_title %}Dashboard{% endblock %}
+
+{% block content %}
+<div class="row">
+    <div class="col-md-4 mb-4">
+        <div class="card">
+            <div class="card-body text-center">
+                <i class="bi bi-send" style="font-size: 2rem; color: #3498db;"></i>
+                <h5 class="card-title mt-2">Initiate STK Push</h5>
+                <p class="card-text text-muted">Send M-Pesa payment request</p>
+                <a href="{% url 'test_mpesa:test_stk_push' %}" class="btn btn-primary">Test Now</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4 mb-4">
+        <div class="card">
+            <div class="card-body text-center">
+                <i class="bi bi-search" style="font-size: 2rem; color: #27ae60;"></i>
+                <h5 class="card-title mt-2">Check Status</h5>
+                <p class="card-text text-muted">Query transaction status</p>
+                <a href="{% url 'test_mpesa:test_check_status' %}" class="btn btn-success">Test Now</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4 mb-4">
+        <div class="card">
+            <div class="card-body text-center">
+                <i class="bi bi-list-ul" style="font-size: 2rem; color: #f39c12;"></i>
+                <h5 class="card-title mt-2">Transactions</h5>
+                <p class="card-text text-muted">View all transactions</p>
+                <a href="{% url 'test_mpesa:test_transactions' %}" class="btn btn-warning">View All</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row mt-4">
+    <div class="col-12">
+        <div class="card">
+            <div class="card-header">
+                <h5 class="mb-0">API Information</h5>
+            </div>
+            <div class="card-body">
+                <div class="row">
+                    <div class="col-md-6">
+                        <p><strong>Base URL:</strong> <code>{{ api_base_url }}</code></p>
+                        <p><strong>Environment:</strong> <span class="badge bg-info">{{ mpesa_environment|default:"sandbox" }}</span></p>
+                        <p><strong>Callback URL:</strong> <code>{{ mpesa_callback_url }}</code></p>
+                    </div>
+                    <div class="col-md-6">
+                        <p><strong>Available Endpoints:</strong></p>
+                        <ul>
+                            <li><code>POST /api/stk-push/</code> - Initiate payment</li>
+                            <li><code>POST /api/check-status/</code> - Check status</li>
+                            <li><code>GET /api/transactions/</code> - List transactions</li>
+                            <li><code>GET /api/transaction/{ref}/</code> - Get by reference</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Quick Stats -->
+<div class="row mt-4">
+    <div class="col-12">
+        <div class="card">
+            <div class="card-header">
+                <h5 class="mb-0">Quick Actions</h5>
+            </div>
+            <div class="card-body">
+                <div class="d-flex gap-2 flex-wrap">
+                    <a href="{% url 'test_mpesa:test_stk_push' %}" class="btn btn-primary">
+                        <i class="bi bi-send"></i> New Payment
+                    </a>
+                    <a href="{% url 'test_mpesa:test_check_status' %}" class="btn btn-success">
+                        <i class="bi bi-search"></i> Check Status
+                    </a>
+                    <a href="{% url 'test_mpesa:test_search_transaction' %}" class="btn btn-info">
+                        <i class="bi bi-search-heart"></i> Search
+                    </a>
+                    <a href="{% url 'test_mpesa:test_transactions' %}" class="btn btn-warning">
+                        <i class="bi bi-list-ul"></i> All Transactions
+                    </a>
+                    <a href="{% url 'test_mpesa:api_documentation' %}" class="btn btn-secondary">
+                        <i class="bi bi-file-text"></i> API Docs
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,83 @@
+{% extends 'test_mpesa/base.html' %}
+
+{% block title %}Transactions - PayAfrica M-Pesa Test{% endblock %}
+
+{% block page_title %}All Transactions ({{ total_count }}){% endblock %}
+
+{% block content %}
+<div class="card">
+    <div class="card-body">
+        <!-- Status Filters -->
+        <div class="mb-3">
+            <div class="btn-group" role="group">
+                <a href="?status=all" class="btn btn-outline-secondary {% if current_filter == 'all' %}active{% endif %}">
+                    All ({{ total_count }})
+                </a>
+                <a href="?status=pending" class="btn btn-outline-warning {% if current_filter == 'pending' %}active{% endif %}">
+                    Pending ({{ status_counts.pending|default:0 }})
+                </a>
+                <a href="?status=success" class="btn btn-outline-success {% if current_filter == 'success' %}active{% endif %}">
+                    Success ({{ status_counts.success|default:0 }})
+                </a>
+                <a href="?status=failed" class="btn btn-outline-danger {% if current_filter == 'failed' %}active{% endif %}">
+                    Failed ({{ status_counts.failed|default:0 }})
+                </a>
+                <a href="?status=cancelled" class="btn btn-outline-warning {% if current_filter == 'cancelled' %}active{% endif %}">
+                    Cancelled ({{ status_counts.cancelled|default:0 }})
+                </a>
+                <a href="?status=timeout" class="btn btn-outline-secondary {% if current_filter == 'timeout' %}active{% endif %}">
+                    Timeout ({{ status_counts.timeout|default:0 }})
+                </a>
+            </div>
+        </div>
+
+        <!-- Transactions Table -->
+        <div class="table-responsive">
+            <table class="table table-striped table-hover">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Phone</th>
+                        <th>Amount</th>
+                        <th>Reference</th>
+                        <th>Description</th>
+                        <th>Status</th>
+                        <th>Checkout ID</th>
+                        <th>Receipt</th>
+                        <th>Created</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for transaction in transactions %}
+                    <tr>
+                        <td><code>{{ transaction.id }}</code></td>
+                        <td>{{ transaction.phone_number }}</td>
+                        <td><strong>KES {{ transaction.amount }}</strong></td>
+                        <td><code>{{ transaction.account_reference }}</code></td>
+                        <td><small>{{ transaction.transaction_desc|default:"-" }}</small></td>
+                        <td>
+                            <span class="status-badge status-{{ transaction.status }}">
+                                {{ transaction.status|upper }}
+                            </span>
+                        </td>
+                        <td><small>{{ transaction.checkout_request_id|default:"-" }}</small></td>
+                        <td><small>{{ transaction.transaction_id|default:"-" }}</small></td>
+                        <td><small>{{ transaction.created_at|slice:":10" }} {{ transaction.created_at|slice:"11:19" }}</small></td>
+                    </tr>
+                    {% empty %}
+                    <tr>
+                        <td colspan="9" class="text-center text-muted py-4">
+                            <i class="bi bi-inbox" style="font-size: 2rem;"></i>
+                            <p class="mt-2">No transactions found</p>
+                            <a href="{% url 'test_mpesa:test_stk_push' %}" class="btn btn-primary btn-sm">
+                                <i class="bi bi-send"></i> Initiate First Transaction
+                            </a>
+                        </td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+{% endblock %}
